@@ -11,7 +11,7 @@ Module
 ```
 # module import di core
 
-core standar > fungsi CROD
+core standar > fungsi CRUD
 ```
 Core
 ... DB
