@@ -10,7 +10,8 @@ from app.core.libs.db import db_query
 
 using this function to select db
 ```
-db_query.select(tables,coloumn_filtering,column_filter=value)
+query = db_query()
+table1 = query.select(tables,coloumn_filtering,column_filter=value)
 ```
 its equivalent with query
 ```
@@ -18,5 +19,6 @@ select * from tables where coloum = value
 ```
 for example
 ```
-db_query.select(users,user_id,column_filter=1
+query = query()
+print query.select_db("asd","asd",value=12)
 ```
