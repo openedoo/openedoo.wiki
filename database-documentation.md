@@ -2,11 +2,11 @@
 
 this framework using orm in sqlalchemy library, its ease to use.
 
-## how to import to another module
-
+#### how to import to another module
+```
 from app.core.libs.db import db_query
-
-## select db
+```
+#### select db
 
 using this function to select db
 ```
