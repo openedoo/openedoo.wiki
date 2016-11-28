@@ -62,7 +62,7 @@ query = db_query()
 
 using this function to select db
 ```
-table1 = query.select(tables,coloumn_filtering,column_filter=value)
+query.select(tables,coloumn_filtering,column_filter=value)
 ```
 its equivalent with query
 ```
@@ -72,4 +72,35 @@ for example
 ```
 query = query()
 print query.select_db("asd","asd",value=12)
+```
+
+#### insert table
+
+using this function to insert table
+```
+data = od_users(
+            username=username,
+            password=password_hash,
+            access_token= access_token,
+            public_key= public_key,
+            private_key=private_key,
+            status=0,
+            role=1,
+            created=now,
+            last_login=now,
+            user_profile=str(user_profile_json)
+        )
+```
+
+
+#### delete
+
+```
+query.delete_db(tables=od_users, data=user_id)
+```
+
+#### update
+
+```
+query.update_db(tables=od_users,column=od_users.access_token,value_column=access_token,dict_update={'name_column':'value_columng'})
 ```
