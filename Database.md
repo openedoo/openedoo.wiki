@@ -1,7 +1,7 @@
 # overview
 
 this framework using orm in sqlalchemy library, its ease to use. how to config database in openedoo just edit file config.json and replace with your mysql/sqlite db configuration
-```
+```json
     "db":
         {
             "db_engine": "mysql",
