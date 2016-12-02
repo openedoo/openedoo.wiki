@@ -1,1 +1,29 @@
-Welcome to the openedoo wiki!
+## Openedoo
+
+> **Openedoo** is open source platform for education. we hope **openedoo** can be future educational platform based on community. Based on flask python with simple structure. Lightweight API and integrated feature like online based test, presention student, etc 
+
+### Documentations
+* [Database Documentations](https://github.com/openedoo/openedoo/wiki/database-documentation)
+* [Management Command Line](https://github.com/openedoo/openedoo/wiki/Management-Command-Line)
+* [CRUD with Openedoo](https://github.com/openedoo/openedoo/wiki/Module-Member)
+
+### How to Use
+
+`git clone https://github.com/openedoo/openedoo`
+
+`pip install -r requirements.txt`
+
+### Migrate Database
+
+`python manage.py db init`
+`python manage.py db migrate`
+`python manage.py db upgrade`
+`python manage.py --help`
+
+### Create New Module
+
+`python manage.py create "module_name"`
+
+### Runserver
+
+`python manage.py runserver`
