@@ -26,3 +26,7 @@ output
 ```
 {u'comment': u'testing modul openedoo', u'requirement': u'openedoo_core', u'pip_library': [], u'name': u'module_hello', u'version': u'0.0.1', u'path': u'/openedoo/'}
 ```
+
+## use git clone
+
+install_git(url="url_openedoo",directory="your directory",name_modul="name modul")
