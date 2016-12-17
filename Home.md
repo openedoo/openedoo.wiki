@@ -34,3 +34,14 @@ python manage.py create "module_name"
 ```bash
 python manage.py runserver
 ```
+
+### install modul
+
+```
+python manage.py install (url)
+```
+example
+
+```
+python manage.py install https://github.com/openedoo/module_hello
+```
