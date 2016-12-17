@@ -30,4 +30,5 @@ $ docker-compose run od bash
 [from_od]$ python manage.py create "test"
 [from_od]$ python manage.py remove test
 [from_od]$ python manage.py install https://github.com/openedoo/module_hello
+[from_od]$ exit
 ```
