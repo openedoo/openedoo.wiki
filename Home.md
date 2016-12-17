@@ -2,6 +2,14 @@
 
 > **Openedoo** is open source platform for education. we hope **openedoo** can be future educational platform based on community. Based on flask python with simple structure. Lightweight API and integrated feature like online based test, presention student, etc 
 
+### > IMPORTANt
+
+please install python-dev,libmysqlclient-dev with your package manager
+
+'''
+python-dev, libmysqlclient-dev
+'''
+
 ### Documentations
 * [Database Documentations](https://github.com/openedoo/openedoo/wiki/Database)
 * [Management Command Line](https://github.com/openedoo/openedoo/wiki/Management-Command-Line)
