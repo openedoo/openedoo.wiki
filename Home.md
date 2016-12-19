@@ -6,9 +6,10 @@
 
 please install python-dev,libmysqlclient-dev with your package manager
 
-'''
-python-dev, libmysqlclient-dev
-'''
+```
+python-dev
+libmysqlclient-dev
+```
 
 ### Documentations
 * [Database Documentations](https://github.com/openedoo/openedoo/wiki/Database)
