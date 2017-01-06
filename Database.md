@@ -14,7 +14,7 @@ this framework using orm in sqlalchemy library, its ease to use. how to config d
 ```
 
 Example database implementation : 
-[Module Member (https://github.com/openedoo/module_member)](https://github.com/openedoo/module_member)
+[Module Member (https://github.com/openedoo/module_member)](https://github.com/openedoo/module_member/blob/master/database.py)
 
 #### how to add new table in database
 
