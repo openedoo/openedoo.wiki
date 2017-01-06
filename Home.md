@@ -47,10 +47,10 @@ python manage.py runserver
 ### install modul
 
 ```
-python manage.py install (url)
+python manage.py module install (url)
 ```
 example
 
 ```
-python manage.py install https://github.com/openedoo/module_hello
+python manage.py module install https://github.com/openedoo/module_hello
 ```
