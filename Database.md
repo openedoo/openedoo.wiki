@@ -13,26 +13,29 @@ this framework using orm in sqlalchemy library, its ease to use. how to config d
         }
 ```
 
+Example database implementation : 
+[Module Member (https://github.com/openedoo/module_member)](https://github.com/openedoo/module_member)
+
 #### how to add new table in database
 
-open file openedoo/core/libs/db/db_tables.py
+open file database.py in your module
 
 insert manually in this code for example
 
 ```
-class od_users(Base):
-	__tablename__ = 'od_user'
-	user_id = Column(Integer,primary_key=True,autoincrement=True)
-	username = Column(String(16), unique=True)
-	password = Column(Text())
-	access_token = Column(Text())
-	public_key = Column(Text())
-	private_key = Column(Text())
-	status = Column(Integer)
-	role = Column(String(64))
-	created = Column(DateTime())
-	last_login = Column(DateTime())
-	user_profile = Column(Text())
+class od_users(db.Model):
+	__tablename__ = '{db_prefix}_user'.format(db_prefix=database_prefix)
+	user_id = db.Column(db.Integer,primary_key=True,autoincrement=True)
+	username = db.Column(db.String(16), unique=True)
+	password = db.Column(db.Text())
+	access_token = db.Column(db.Text())
+	public_key = db.Column(db.Text())
+	private_key = db.Column(db.Text())
+	status = db.Column(db.Integer)
+	role = db.Column(db.String(64))
+	created = db.Column(db.DateTime())
+	last_login = db.Column(db.DateTime())
+	user_profile = db.Column(db.Text())
 	def __init__(self,username,password,access_token,public_key,private_key,status,role,created,last_login,user_profile):
 		self.username = username
 		self.password = password
@@ -44,7 +47,11 @@ class od_users(Base):
 		self.created = created
 		self.last_login = last_login
 		self.user_profile = user_profile
-
+```
+check in openedoo/tables.py 
+##### add this line
+```
+from modules.{module_name} import database
 ```
 after that, please migrate your database with this command line
 
