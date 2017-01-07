@@ -16,19 +16,18 @@ $ docker-compose stop
 $ docker-compose start
 ```
 
-### Create Module
+### Openedoo CLI
 ```bash
-$ docker-compose stop od
-$ docker-compose run od python manage.py create "test"
-$ docker-compose start od
+$ docker-compose exec od bash
+[from_od]$ openedoo --help
 ```
 
 ### Manage Module
 ```bash
-$ docker-compose stop od
-$ docker-compose run od bash
-[from_od]$ python manage.py create "test"
-[from_od]$ python manage.py remove test
-[from_od]$ python manage.py install https://github.com/openedoo/module_hello
+$ docker-compose exec od bash
+[from_od]$ openedoo module create "test"
+[from_od]$ openedoo module remove test
+[from_od]$ openedoo module install https://github.com/openedoo/module_hello
 [from_od]$ exit
+$ docker-compose restart od
 ```
